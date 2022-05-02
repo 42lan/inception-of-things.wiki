@@ -20,14 +20,14 @@ VAGRANT_VAGRANTFILE=Vagrantfile_two vagrant ssh
 ```
 </details>
 
-## Implementation of p1
+# Implementation of p1
 
 The IP addresses are dedicated on the eth1 interface.<br/>
 The IP of the first machine (Server) is 192.168.42.110/24<br/>
 The IP of the second machine (ServerWorker) is 192.168.42.111/24
 
 ```shell
-VAGRANT_VAGRANTFILE=Vagrantfile_nfs vagrant up
+vagrant up
 Bringing machine 'amalsagoS' up with 'virtualbox' provider...
 Bringing machine 'amalsagoSW' up with 'virtualbox' provider...
 ==> amalsagoS: Importing base box 'centos/7'...
