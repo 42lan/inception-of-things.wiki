@@ -65,7 +65,7 @@
 </details>
 
 <details>
-<summary>K* useful commands</summary>
+<summary>Kubectl useful commands</summary>
 
 > <details>
 > <summary>Show list of all nodes in wide format</summary>
