@@ -1,5 +1,5 @@
 <details>
-<summary>Virtual Box useful commands</summary>
+<summary>VirtualBox</summary>
 
 > <details>
 > <summary>List all available virtual machines</summary>
@@ -18,7 +18,7 @@
 </details>
 
 <details>
-<summary>Vagrant useful commands</summary>
+<summary>Vagrant</summary>
 
 > <details>
 > <summary>Specify Vagrantfile with customized name</summary>
@@ -65,7 +65,7 @@
 </details>
 
 <details>
-<summary>Kubectl useful commands</summary>
+<summary>Kubectl</summary>
 
 > <details>
 > <summary>Show list of all nodes in wide format</summary>
