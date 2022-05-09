@@ -1,4 +1,3 @@
-# Inception of Things
 _Have you heard about that recursion joke?_
 
 📚 [Here](https://github.com/wen/iot/wiki) is the Wiki page of the project.
