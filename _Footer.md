@@ -1,0 +1,1 @@
+[42](https://42.fr/) | [2022](https://en.wikipedia.org/wiki/2022) | [IoT](https://github.com/42lan/inception-of-things/wiki) | [sucho](https://github.com/sungyongcho) & [amalsago](https://github.com/42lan) ッ
