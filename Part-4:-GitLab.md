@@ -1,10 +1,8 @@
-# Bonus
-
-- requirements
-    - Your Gitlab instance must run locally.
-    - Configure Gitlab to make it work with your cluster.
-    - Create a dedicated namespace named gitlab
-    - Everything you did in Part 3 must work with your local Gitlab.
+**requirements**
+  - Your Gitlab instance must run locally.
+  - Configure Gitlab to make it work with your cluster.
+  - Create a dedicated namespace named gitlab
+  - Everything you did in Part 3 must work with your local Gitlab.
     
 There are couple different ways to achieve, and the group is decided to just add GitLab on Vagrant VM.
 
